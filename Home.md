@@ -4,8 +4,9 @@
 
 ## Скрипты
 
-- **xtools**    
-[getDescription](https://github.com/nvkzNemo/panels.cc/wiki/getDescription)
+- [Поиск ключей ActionManager (getDescription)](https://github.com/nvkzNemo/panels.cc/wiki/getDescription)
+- [xtools](https://github.com/nvkzNemo/panels.cc/wiki/xtools)
+
 
 ## Прочее
 
