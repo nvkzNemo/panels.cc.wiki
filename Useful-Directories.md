@@ -1,5 +1,5 @@
 ## Extensions location  
-#### Adobe CC 2014 / 2015:
+#### CC 2014 / 2015:
 Mac:  
 ```
 ~/Library/Application Support/Adobe/CEP/extensions` 
