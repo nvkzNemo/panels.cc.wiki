@@ -15,7 +15,7 @@ Win (user):
 C:\Users\[ USER ]\AppData\Roaming\Adobe\CEP\extensions
 ```  
 
-#### CC (14.0):  
+#### CC:  
 Mac:  
 ```
 ~/Library/Application Support/Adobe/CEPServiceManager4/extensions
