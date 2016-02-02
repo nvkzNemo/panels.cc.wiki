@@ -40,5 +40,5 @@ Mac:
 ## Enabling debug mode  
 Mac:  
 ```
-/Library/Preferences/com.adobe.CSXS.6.plist
+/Library/Preferences/com.adobe.CSXS.[CSXS VERSION].plist
 ```
