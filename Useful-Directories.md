@@ -38,12 +38,8 @@ Mac:
 ```  
   
 ## Enabling debug mode  
-Mac:  
-```
-/Library/Preferences/com.adobe.CSXS.[CSXS VERSION].plist
-```
+Mac:    
+`~/Library/Preferences/com.adobe.CSXS.[ version ].plist` — add a row with String key `PlayerDebugMode`, and value `1`
 
-Win (regedit):
-```
-\HKEY_CURRENT_USER\SOFTWARE\Adobe\CSXS.[CSXS VERSION]
-```
+Win (regedit):    
+`HKEY_CURRENT_USER/Software/Adobe/CSXS.[ version ]` — add a String key named `PlayerDebugMode`, and value `1`
