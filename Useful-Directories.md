@@ -42,3 +42,8 @@ Mac:
 ```
 /Library/Preferences/com.adobe.CSXS.[CSXS VERSION].plist
 ```
+
+Win (regedit):
+```
+\HKEY_CURRENT_USER\SOFTWARE\Adobe\CSXS.[CSXS VERSION]
+```
