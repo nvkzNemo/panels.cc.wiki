@@ -3,6 +3,7 @@
 ## HTML-панели
 
 - [Функции CSInterface](https://github.com/nvkzNemo/panels.cc/wiki/CSInterface-functions)
+- [Системные пути](https://github.com/nvkzNemo/panels.cc/wiki/Useful-Directories)
 
 ## Скрипты
 
