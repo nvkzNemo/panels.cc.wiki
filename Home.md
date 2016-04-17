@@ -12,4 +12,5 @@
 
 ## Прочее
 
+- [Функции CSInterface](https://github.com/nvkzNemo/panels.cc/wiki/CSInterface-functions)
 - [Полезные ссылки](https://github.com/nvkzNemo/panels.cc/wiki/Resources)
